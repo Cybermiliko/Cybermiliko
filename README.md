@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Diego 👋
 
-<!--
-**Cybermiliko/Cybermiliko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical cross-platform applications with Flutter, with a focus on inventory management, warehouse workflows, and reliable tools for day-to-day operations.
 
-Here are some ideas to get you started:
+## Current project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Warehouse WMS](https://github.com/Cybermiliko/warehouse-wms)
+
+A warehouse inventory application for iPhone, iPad, macOS, and Android. It includes stock search, barcode and SSCC support, quantity tracking, movement history, import/export tools, templates, printing, and sharing.
+
+The production source and inventory data remain private. The public repository contains product information, screenshots, support, and release updates.
+
+## Technologies
+
+- Flutter and Dart
+- iOS, iPadOS, and macOS
+- Android
+- SQLite and local-first data workflows
+- Barcode scanning, PDF generation, printing, and sharing
+- GitHub Actions and structured release workflows
+
+## Support
+
+For Warehouse WMS help, bug reports, or feature requests, visit the [public support repository](https://github.com/Cybermiliko/warehouse-wms/issues).
+
+Please never include passwords, customer data, or private inventory exports in a public issue.
+
+## Donate
+
+Donation options will be added after an official payment channel is configured. In the meantime, you can support the project by starring [Warehouse WMS](https://github.com/Cybermiliko/warehouse-wms), sharing it, or submitting useful feedback.
