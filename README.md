@@ -26,5 +26,6 @@ For Warehouse WMS help, bug reports, or feature requests, visit the [public supp
 Please never include passwords, customer data, or private inventory exports in a public issue.
 
 ## Donate
+## (https://paypal.me/iamdi3go)
 
 Donation options will be added after an official payment channel is configured. In the meantime, you can support the project by starring [Warehouse WMS](https://github.com/Cybermiliko/warehouse-wms), sharing it, or submitting useful feedback.
